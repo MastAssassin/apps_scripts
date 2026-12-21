@@ -3,6 +3,7 @@
 #include <math.h>
 #include <ostream>
 #include <string>
+#include <sys/types.h>
 
 using namespace std;
 
@@ -42,7 +43,7 @@ void start(char x)
 void hextox()
 {
 
-  int z;
+   int z;
   cout << "Hexstring: ";
   cin >> hex >> z;
   if (cin.fail())
@@ -112,17 +113,17 @@ void dectox()
 }
 void hexcomp()
 {
-  int a;
-  int b;
+  string a;
+  string b;
   cout << "Hexstring one: ";
-  cin >> hex >> a;
+  cin >> a;
   if (cin.fail())
   {
     cout << "Illegal input!" << endl;
     return;
   }
   cout << "Hexstring two: ";
-  cin >> hex >> b;
+  cin >> b;
   if (cin.fail())
   {
     cout << "Illegal input!" << endl;
